@@ -2,133 +2,97 @@
 layout: default
 ---
 
-<!-- ========== About ========== -->
-<div class="docs-section" id="about">
-  <h5>About</h5>
-  Hello! I’m a master’s student in
-  <b><a href="https://ee.yonsei.ac.kr/ee_en/index.do">Electrical and Electronic Engineering</a></b>
-  at <b><a href="https://www.yonsei.ac.kr/en_sc/">Yonsei University</a></b>.
-  I work with Prof. DoSik Hwang in the Medical Artificial Intelligence Laboratory.
-  I graduated summa cum laude from <b><a href="https://www.dongguk.edu/eng/main">Dongguk University</a></b>
-  with a double major in Statistics and Convergence Software.
-  <br>
-  <br>
-  My research interests include <b>vision-language models (VLMs)</b>,
-  <b>vision-language-action models (VLAs)</b>, and <b>multimodal medical AI</b>,
-  particularly for medical imaging.
-  <br>
-  <br>
-  I am always open to collaboration and discussion. If you are interested in similar topics,
-  please feel free to reach out!
+<div class="bio">
+  <p>I study <a href="https://ee.yonsei.ac.kr/ee_en/index.do">Electrical and Electronic Engineering</a> at
+    <a href="https://www.yonsei.ac.kr/en_sc/">Yonsei University</a>, where I work with Prof. DoSik Hwang in the Medical Artificial Intelligence Laboratory.
+    I graduated summa cum laude from <a href="https://www.dongguk.edu/eng/main">Dongguk University</a> with a double major in Statistics and Convergence Software.</p>
+  <p>My research interests include <strong>vision-language models (VLMs)</strong>, <strong>vision-language-action models (VLAs)</strong>, and <strong>multimodal medical AI</strong>, particularly for medical imaging.
+    If you’re interested in collaborating, <a href="mailto:{{ site.data.main_info.email }}">get in touch</a>.</p>
 </div>
 
-<!-- ========== News ========== -->
-<div class="docs-section">
-  <h5>News</h5>
-  <div class="row no-gutters">
-    <div class="col-12 col-md-12 text-md-left">
-      <b class="bbold" style="color:#fa8072;">July 2026</b>&nbsp;&nbsp;&nbsp;&nbsp;
-      Our paper "Evaluation of LLMs for Automated Dental-to-Medical Consult Letter Generation" has been accepted to <b>International Dental Journal</b>!
-    </div>
+<div class="docs-section" id="news">
+  <h2>News</h2>
+  <div class="news-item">
+    <time datetime="2026-07">Jul 2026</time>
+    <p>The <em>International Dental Journal</em> accepted our <a href="https://doi.org/10.1016/j.identj.2026.111088">paper on AI-generated consult letters</a>.</p>
   </div>
-  <div class="row no-gutters">
-    <div class="col-12 col-md-12 text-md-left">
-      <b class="bbold" style="color:#fa8072;">July 2026</b>&nbsp;&nbsp;&nbsp;&nbsp;
-      Launched my personal academic website!
-    </div>
+  <div class="news-item">
+    <time datetime="2026-07">Jul 2026</time>
+    <p>I launched my academic website.</p>
   </div>
 </div>
 
-<!-- ========== Education ========== -->
+<div class="docs-section" id="publications">
+  <h2>Publications &amp; Conference Presentations</h2>
+  <article class="paper">
+    <div class="paper-meta">2026 <span>Journal</span></div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.identj.2026.111088" target="_blank" rel="noopener">Evaluation of LLMs for Automated Dental-to-Medical Consult Letter Generation: Comparative Study <span aria-hidden="true">↗</span></a></h3>
+      <p>Dareen Eom, Kyeol Koh, <strong>Howon Chung</strong>, Kwangsoo Kim, Sang-Hwa Lee</p>
+      <p><em>International Dental Journal</em>, 76(5), 111088</p>
+      <p class="metric">IF 5.2 · JCR Q1 in Dentistry, Oral Surgery &amp; Medicine (Top 10%)</p>
+    </div>
+  </article>
+  <article class="paper">
+    <div class="paper-meta">2025 <span>Poster</span></div>
+    <div>
+      <h3>AI and Machine Learning Approaches for Early Stroke Detection via Facial and Speech Analysis</h3>
+      <p><strong>Howon Chung</strong>, H. Yang, D. Yoo, G. Jeong, J. Park, Y. Shin</p>
+      <p><em>AICompS 2025</em> · First author</p>
+      <p class="prize"><i class="fa fa-trophy" aria-hidden="true"></i> Best Poster Award</p>
+    </div>
+  </article>
+  <article class="paper">
+    <div class="paper-meta">2025 <span>Poster</span></div>
+    <div>
+      <h3>Development of a Prognostic Score for Kawasaki Disease for Clinical Application: Machine Learning-Based Prediction of IVIG Resistance and Coronary Artery Aneurysm</h3>
+      <p><strong>Howon Chung</strong>, W. Park, K. Kim, S. Lee</p>
+      <p><em>KSDH 2025 Spring Conference</em> · First author</p>
+      <p class="prize"><i class="fa fa-trophy" aria-hidden="true"></i> Outstanding Poster Award</p>
+    </div>
+  </article>
+</div>
+
 <div class="docs-section" id="education">
-  <h5>Education</h5>
+  <h2>Education</h2>
   {% include vitae.html items=site.data.experience.education %}
 </div>
 
-<!-- ========== PUBLICATIONS ========== -->
-<div class="docs-section" id="publications">
-  <h5>Publications &amp; Conference Presentations</h5>
-
-  <div class="tab-content">
-    <div class="tab-pane active" id="papers-selected">
-
-      <div class="paper">
-        <div class="row">
-          <div class="twelve columns">
-            <h5>2026</h5><hr />
-            <p class="title"><b>Evaluation of LLMs for Automated Dental-to-Medical Consult Letter Generation: Comparative Study</b></p>
-            <p>Dareen Eom, Kyeol Koh, <b><u>Howon Chung</u></b>, Kwangsoo Kim, Sang-Hwa Lee</p>
-            <p><i>International Dental Journal</i>, 76(5), 111088 &nbsp;<span style="color:#888;">IF 5.2, JCR Q1 in Dentistry, Oral Surgery &amp; Medicine (Top 10%)</span></p>
-            <div class="paper-buttons">
-              <a class="button" href="https://doi.org/10.1016/j.identj.2026.111088" target="_blank">Paper</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="paper">
-        <div class="row">
-          <div class="twelve columns">
-            <h5>2025</h5><hr />
-            <p class="title"><b>AI and Machine Learning Approaches for Early Stroke Detection via Facial and Speech Analysis</b></p>
-            <p><b><u>Howon Chung</u></b>, H. Yang, D. Yoo, G. Jeong, J. Park, Y. Shin</p>
-            <p><i>AICompS 2025</i> · Poster · First author · <b>Best Poster Award</b></p>
-          </div>
-        </div>
-      </div>
-
-      <div class="paper">
-        <p class="title"><b>Development of a Prognostic Score for Kawasaki Disease for Clinical Application: Machine Learning-Based Prediction of IVIG Resistance and Coronary Artery Aneurysm</b></p>
-        <p><b><u>Howon Chung</u></b>, W. Park, K. Kim, S. Lee</p>
-        <p><i>KSDH 2025 Spring Conference</i> · Poster · First author · <b>Outstanding Poster Award</b></p>
-      </div>
-    </div>
-  </div>
-</div>
-
 <div class="docs-section" id="experience">
-  <h5>Research Experience</h5>
+  <h2>Research Experience</h2>
   <div class="vitae-timeline">
     {% include vitae.html items=site.data.experience.research timeline=true %}
   </div>
 </div>
 
-<div class="docs-section" id="awards">
-  <h5>Awards</h5>
-  {% include vitae.html items=site.data.awards.awards %}
-</div>
-
-<div class="docs-section" id="honors">
-  <h5>Scholarships &amp; Academic Honors</h5>
-  {% include vitae.html items=site.data.awards.honors %}
-</div>
-
 <div class="docs-section" id="teaching">
-  <h5>Teaching Experience</h5>
+  <h2>Teaching Experience</h2>
   <div class="vitae-timeline">
     {% include vitae.html items=site.data.experience.teaching timeline=true %}
   </div>
 </div>
 
 <div class="docs-section" id="work">
-  <h5>Work Experience</h5>
+  <h2>Work Experience</h2>
   <div class="vitae-timeline">
     {% include vitae.html items=site.data.experience.work timeline=true %}
   </div>
 </div>
 
+<div class="docs-section" id="awards">
+  <h2>Awards</h2>
+  {% include vitae.html items=site.data.awards.awards %}
+</div>
+
+<div class="docs-section" id="honors">
+  <h2>Scholarships &amp; Academic Honors</h2>
+  {% include vitae.html items=site.data.awards.honors %}
+</div>
+
 <div class="docs-section" id="service">
-  <h5>Academic Service</h5>
+  <h2>Academic Service</h2>
   {% include vitae.html items=site.data.experience.service %}
-
   {% if site.data.main_info.cv and site.data.main_info.cv != "" %}
-  <p><a href="{{ site.data.main_info.cv | relative_url }}" target="_blank" rel="noopener">Full CV (PDF)</a></p>
+  <a class="full-cv" href="{{ site.data.main_info.cv | relative_url }}" target="_blank" rel="noopener">Full CV (PDF) ↗</a>
   {% endif %}
-
-  <p class="theme-credit">
-    Jekyll theme adapted from
-    <a href="https://seungonekim.github.io/">Seungone Kim's website</a>,
-    <a href="https://junmokang.github.io/">Junmo Kang's website</a>, and
-    <a href="https://joeljang.github.io/">Joel Jang's website</a>.
-  </p>
 </div>
