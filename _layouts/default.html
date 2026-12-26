@@ -66,9 +66,9 @@
             <p>{{ site.data.main_info.email }}</p>
             <p>
               {% if site.data.main_info.cv and site.data.main_info.cv != "" %}
-              <span onclick="window.open('{{ site.data.main_info.cv }}')" style="cursor: pointer">
-                <i class="fa fa-download" aria-hidden="true"></i>
-              </span>
+              <a class="profile-link" href="{{ site.data.main_info.cv | relative_url }}" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF)" title="CV (PDF)">
+                <i class="ai fa ai-cv-square" aria-hidden="true"></i>
+              </a>
               {% endif %}
 
               {% if site.data.main_info.semantic_scholar and site.data.main_info.semantic_scholar != "" %}
@@ -81,6 +81,12 @@
               <span onclick="window.open('{{ site.data.main_info.google_scholar }}')" style="cursor: pointer">
                 <i class="ai fa ai-google-scholar-square" aria-hidden="true"></i>
               </span>
+              {% endif %}
+
+              {% if site.data.main_info.orcid and site.data.main_info.orcid != "" %}
+              <a class="profile-link" href="{{ site.data.main_info.orcid }}" target="_blank" rel="me noopener" aria-label="ORCID profile" title="ORCID">
+                <i class="ai fa ai-orcid" aria-hidden="true"></i>
+              </a>
               {% endif %}
 
               {% if site.data.main_info.linkedin and site.data.main_info.linkedin != "" %}
@@ -116,13 +122,13 @@
           {{ site.data.main_info.name }}
         </div>
         <div class="four columns">
-          Last updated on August 1, 2026
+          Last updated on December 27, 2026
         </div>
         <div class="four columns">
           {% if site.data.main_info.cv and site.data.main_info.cv != "" %}
-          <span onclick="window.open('{{ site.data.main_info.cv }}')" style="cursor: pointer">
+          <a class="profile-link" href="{{ site.data.main_info.cv | relative_url }}" download aria-label="Download CV (PDF)" title="Download CV (PDF)">
             <i class="fa fa-download" aria-hidden="true"></i>
-          </span>
+          </a>
           {% endif %}
           {% if site.data.main_info.github and site.data.main_info.github != "" %}
           <span onclick="window.open('{{ site.data.main_info.github }}')" style="cursor: pointer">

@@ -13,6 +13,9 @@ h4 {
 .main-description .fa {
   font-size: 22px;
   margin-top: 5px; }
+.profile-link {
+  color: inherit;
+  text-decoration: none; }
 .paper {
   margin-bottom: 20px }
 .paper .title {
