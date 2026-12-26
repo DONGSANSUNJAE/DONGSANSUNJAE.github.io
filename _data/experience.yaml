@@ -1,31 +1,63 @@
-experiences:
+education:
+  - place: Yonsei University
+    time: Mar. 2026 – Present
+    title: M.S. in Electrical and Electronic Engineering
+    details:
+      - "Advisor: Prof. DoSik Hwang"
 
-- place: "Yonsei University"
-  time: "2026 - Present"
-  title: "M.S. in Electrical and Electronic Engineering"
-  subtitle: "Department of Electrical and Electronic Engineering"
-  category: "school"
+  - place: Dongguk University
+    time: Mar. 2020 – Aug. 2025
+    title: B.S. in Statistics and Convergence Software (double major)
+    details:
+      - "GPA: 4.25/4.5 · Summa cum laude · Early graduation"
+      - "Thesis: Development and Evaluation of Inpatient Survival Prediction Model through Medical Data Analysis"
+      - "Advisor: Prof. Yongsung Joo"
 
-- place: "Yonsei University"
-  time: "Dec. 2025 - Present"
-  title: "Medical AI Researcher"
-  subtitle: "MAI Lab"
-  category: "work"
+research:
+  - place: Yonsei University
+    time: Dec. 2025 – Present
+    title: Researcher, Medical Artificial Intelligence Laboratory
+    details:
+      - "Advisor: Prof. DoSik Hwang"
 
-- place: "Seoul National University Hospital (SNUH)"
-  time: "Mar. 2025 - Feb. 2026"
-  title: "Medical AI Researcher"
-  subtitle: "BMI Lab"
-  category: "work"
+  - place: Seoul National University Hospital (SNUH)
+    time: Mar. 2025 – Feb. 2026
+    title: Researcher, Bio-Medical Informatics Lab
+    details:
+      - "Advisor: Prof. Kwangsoo Kim"
 
-- place: "Hanmi Pharmaceuticals"
-  time: "Jan. 2024 - Feb. 2024"
-  title: "DM/Stat"
-  subtitle: "New product clinical team."
-  category: "work"
+teaching:
+  - place: Seoul National University, College of Medicine
+    time: Mar. 2025 – Dec. 2025
+    title: Teaching Assistant
+    details:
+      - Healthcare and Data Science (Fall 2025)
+      - R Programming and Data Visualization (Spring 2025)
 
-- place: "Dongguk University"
-  time: "2020 - 2025"
-  title: "B.S. in Statistics (summa cum laude)"
-  subtitle: "Department of Statistics"
-  category: "school"
+  - place: Dongguk University
+    time: Mar. 2025 – Aug. 2025
+    title: Teaching Assistant
+    details:
+      - Open Source Software Project, Convergence Software Program
+
+work:
+  - place: Hanmi Pharmaceutical Co., Ltd.
+    time: Jan. 2024 – Feb. 2024
+    title: Clinical Data Management & Statistics (short-term contract)
+    details:
+      - New Product Clinical Team, CR1 Group
+
+  - place: Dongguk University, Graduate School of Business
+    time: Nov. 2023 – Jul. 2025
+    title: Work-Study Student, Academic Affairs Office
+
+service:
+  - place: Abstract Reviewer
+    time: Dec. 2026
+    title: ISMRM & ISMRT Annual Meeting & Exhibition 2027
+    details:
+      - Vancouver, Canada
+
+  - place: Journal Reviewer
+    time: Dec. 2025
+    title: Biomedical Engineering Letters (Springer)

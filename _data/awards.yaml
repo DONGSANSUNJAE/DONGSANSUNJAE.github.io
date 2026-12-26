@@ -1,41 +1,66 @@
 awards:
+  - place: Best Poster Award
+    time: Nov. 2025
+    title: AICompS 2025, Korea Information Processing Society (KIPS)
+    details:
+      - International Conference on Artificial Intelligence Computing and Systems · Fukuoka, Japan
 
-- award: "Best Poster Award"
-  date: "Dec. 2025"
-  issuer: "AICompS, Korea Information Processing Society"
-  event: "The International Conference on Artificial Intelligence Computing and Systems"
+  - place: Outstanding Poster Award (Second Prize)
+    time: Jun. 2025
+    title: Korean Society of Digital Health
+    details:
+      - 2025 Spring Conference · Seongnam, Korea
 
-- award: "Excellence Award (2nd place)"
-  date: "Jun. 2025"
-  issuer: "Korean Society of Digital Health"
-  event: "Spring Conference of the Korean Digital Health Association 2025"
+  - place: Second Prize
+    time: Jun. 2025
+    title: Dongguk University
+    details:
+      - Summer Comprehensive Design Competition · Seoul, Korea
 
-- award: "Excellence Award (2nd place)"
-  date: "Jun. 2025"
-  issuer: "Dongguk University"
-  event: "Dongguk University Summer Comprehensive Design Competition"
+  - place: Research Award
+    time: May 2025
+    title: Korean Society of Kawasaki Disease
+    details:
+      - 19th Kawasaki Disease Symposium · Korea
 
-- award: "Academic Award"
-  date: "May 2025"
-  issuer: "Korean Society of Kawasaki Disease"
-  event: "2025 Academic Conference of the Korean Society of Kawasaki Disease (19th Kawasaki Disease Symposium)"
+  - place: First Prize
+    time: Jan. 2025
+    title: Korea Land & Housing Corporation (LH)
+    details:
+      - 2024 Urban Data Analysis Idea Contest · Korea
+      - "Project: Estimating the number of shared vehicles needed for public housing"
 
-- award: "Grand Prize (1st place)"
-  date: "Jan. 2025"
-  issuer: "Korea Land & Housing Corporation (LH)"
-  event: "National Land and Urban Data Analysis Project on Public Housing Sharing Vehicle Appropriate Size"
+  - place: Honorable Mention
+    time: Dec. 2024
+    title: NH Investment & Securities
+    details:
+      - 2024 Big Data Competition · Seoul, Korea
 
-- award: "Honorable Mention"
-  date: "Dec. 2024"
-  issuer: "NH Investment & Securities Co., Ltd."
-  event: "2024 NH Investment & Securities Big Data Competition"
+  - place: First Prize
+    time: Dec. 2023
+    title: Jeju Technopark
+    details:
+      - AI Competition on Portable Skin Diagnosis Data · Korea
 
-- award: "Grand Prize (1st place)"
-  date: "Dec. 2023"
-  issuer: "Jeju Technopark"
-  event: "AI Competition to Predict Skin Precision Diagnostics Using Portable Skin Diagnostic Data"
+  - place: First Prize
+    time: Nov. 2023
+    title: Dongguk University, College of Natural Sciences
+    details:
+      - 18th Student Research Competition · Seoul, Korea
 
-- award: "Grand Prize (1st place)"
-  date: "Nov. 2023"
-  issuer: "Dongguk University"
-  event: "18th Science University Student Research Project Competition"
+honors:
+  - place: Outstanding Graduate Award
+    time: Aug. 2025
+    title: Dongguk University
+
+  - place: Human Resources Development Scholarship
+    time: 2023 – 2025
+    title: Dongguk University · 4 semesters
+
+  - place: Fellowship Scholarship
+    time: Feb. 2023
+    title: Dongguk University
+
+  - place: Dean’s List
+    time: 2020 – 2025
+    title: Dongguk University · 6 semesters

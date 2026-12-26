@@ -1,0 +1,13 @@
+{% for item in include.items %}
+<div class="vitae-item">
+  {% if include.timeline %}<span class="vitae-marker" aria-hidden="true"></span>{% endif %}
+  <p class="title">
+    <b>{{ item.place | escape }}</b>
+    <span class="vitae-time">{{ item.time | escape }}</span>
+  </p>
+  <p class="vitae-role">{{ item.title | escape }}</p>
+  {% for detail in item.details %}
+  <p class="vitae-desc">{{ detail | escape }}</p>
+  {% endfor %}
+</div>
+{% endfor %}
