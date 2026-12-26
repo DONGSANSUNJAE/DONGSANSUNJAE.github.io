@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/hc.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/libs/external/font-awesome-4.7.0/css/font-awesome.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/libs/external/academicons-1.8.6/css/academicons.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/libs/custom/profile.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/libs/custom/profile.css' | relative_url }}?v=3">
   <script defer src="{{ '/libs/custom/profile.js' | relative_url }}?v=2"></script>
 </head>
 <body id="top">
@@ -37,29 +37,10 @@
   <main id="main">
     <div class="profile-band" id="about">
       <div class="profile wrap">
-        <svg class="waves" viewBox="0 0 920 300" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="ripple">
-              <stop stop-color="#4285d4" stop-opacity="0"/>
-              <stop offset=".23" stop-color="#70b7ec" stop-opacity=".38"/>
-              <stop offset=".55" stop-color="#3770c1" stop-opacity=".48"/>
-              <stop offset=".8" stop-color="#589ee1" stop-opacity=".46"/>
-              <stop offset="1" stop-color="#5e9ad8" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <g fill="none" stroke="url(#ripple)" stroke-width=".85">
-            {% for i in (0..32) %}
-            <path d="M0 {{ i | times: 3 | plus: 108 }}
-              C144 {{ i | times: 5 | plus: 100 }} 180 {{ i | times: -4 | plus: 279 }} 335 {{ i | times: -5 | plus: 212 }}
-              S571 {{ i | times: 6 | plus: 15 }} 696 {{ i | times: 3 | plus: 121 }}
-              S850 {{ i | times: -5 | plus: 210 }} 920 {{ i | times: -3 | plus: 164 }}"/>
-            {% endfor %}
-          </g>
-        </svg>
         <div class="intro">
-          {% assign surname = profile.name | split: ' ' | last %}
-          <h1>{{ profile.name | remove: surname | strip | escape }} <em>{{ surname | escape }}</em></h1>
-          <p>{{ profile.title }}</p>
+          <div class="lab">Medical <span class="long">Artificial Intelligence</span><span class="short">AI</span> Laboratory</div>
+          <h1>{{ profile.name | escape }}</h1>
+          <p>{{ profile.title | escape }}</p>
           <div class="email-row">
             <a class="email" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
             <button class="copy" hidden type="button" aria-label="Copy email address" title="Copy email address">
@@ -72,7 +53,7 @@
           </div>
         </div>
         <div class="portrait-frame">
-          <img class="portrait" src="{{ profile.profile_pic | relative_url }}" width="182" height="182" alt="{{ profile.name }}">
+          <img class="portrait" src="{{ profile.profile_pic | relative_url }}" width="312" height="312" alt="{{ profile.name }}">
         </div>
         <div class="contacts">
           {% if profile.google_scholar and profile.google_scholar != "" %}
