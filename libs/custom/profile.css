@@ -67,52 +67,56 @@ nav a[aria-current]::after {
 
 /* Profile */
 .profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 166px;
-  align-items: center;
-  column-gap: 36px;
-  padding-block: 46px 39px;
+  padding-block: 26px 25px;
   border-bottom: 1px solid var(--line);
 }
-.portrait-frame {
-  grid-column: 2;
-  grid-row: 1 / 3;
-  border-radius: 15px;
-  overflow: hidden;
-  background: #ecf1f6;
-}
-.portrait {
-  display: block;
+.campus {
   width: 100%;
   height: auto;
-  filter: saturate(.52) contrast(1.04) brightness(1.035);
+  display: block;
+  aspect-ratio: 4.28;
+  object-fit: cover;
+  object-position: 66% 48%;
+  border-radius: 16px;
 }
-.intro { align-self: end; }
-.lab {
-  color: #486683;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .115em;
-  text-transform: uppercase;
-  line-height: 1.45;
-  margin-bottom: 17px;
+.profile-info {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  grid-template-areas: "portrait intro email" "portrait links links";
+  align-items: start;
+  gap: 12px 26px;
+  padding: 24px 6px 0 22px;
 }
-.lab .short { display: none; }
+.portrait-frame {
+  grid-area: portrait;
+  border-radius: 21px;
+  padding: 5px;
+  margin-top: -53px;
+  background: white;
+  position: relative;
+  box-shadow: 0 1px 4px #1339680c;
+}
+.portrait { display: block; width: 100%; height: auto; border-radius: 16px; }
+.intro { grid-area: intro; }
 .profile h1 {
-  font-size: clamp(48px, 5.2vw, 59px);
+  font-size: clamp(42px, 4.7vw, 51px);
   letter-spacing: -.042em;
-  font-weight: 470;
-  line-height: 1.05;
+  font-weight: 490;
+  line-height: 1.07;
+  margin-bottom: 3px;
 }
-.intro p {
-  font-size: 18px;
-  line-height: 1.5;
-  letter-spacing: -.012em;
-  color: var(--body);
-  margin: 3px 0 1px;
+.intro p { font-size: 17px; line-height: 1.45; letter-spacing: -.015em; color: var(--ink); }
+.intro .lab { margin-top: 2px; font-size: 15px; color: var(--light); }
+.lab .short { display: none; }
+.email-row {
+  grid-area: email;
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: fit-content;
+  margin-top: 10px;
 }
-.email-row { display: flex; align-items: center; position: relative; width: fit-content; }
-.email { font-size: 15px; }
+.email { font-size: 15px; color: #1266b2; }
 .copy {
   cursor: pointer; background: transparent; border: 0;
   color: #57738f; padding: 7px; margin-left: 2px; line-height: 0;
@@ -123,28 +127,22 @@ nav a[aria-current]::after {
   position: absolute; bottom: 100%; right: 0; padding: 3px 10px; border-radius: 5px;
 }
 .contacts {
-  align-self: start;
+  grid-area: links;
   flex-wrap: wrap;
-  gap: 8px 10px;
-  margin-top: 16px;
+  gap: 6px 24px;
 }
 .contacts a {
-  gap: 7px;
-  min-height: 35px;
-  padding-inline: 11px;
+  gap: 6px;
+  min-height: 34px;
+  font-size: 14px;
   color: var(--ink);
-  font-size: 13px;
-  border: 1px solid #dce4ec;
-  border-radius: 7px;
 }
-.contacts i { font-size: 16px; color: #3e6282; }
-.contacts .ai-google-scholar { font-size: 19px; }
-.contacts a:hover, .contacts a:focus-visible {
-  background: #f4f8fc;
-  border-color: #acc5dc;
-  color: var(--link);
-  text-decoration: none;
-}
+.contacts i { font-size: 18px; }
+.contacts .ai-google-scholar { font-size: 22px; color: #2878d4; }
+.contacts .ai-orcid { color: #77a51e; }
+.contacts .fa-github { color: #182334; }
+.contacts .fa-linkedin-square { color: #086ab9; }
+.contacts a:hover, .contacts a:focus-visible { color: var(--link); }
 .bio { padding-top: 34px; line-height: 1.76; font-size: 16.5px; text-wrap: pretty; }
 .bio p+p { margin-top: 13px; }
 .bio a, .news-item a { text-decoration: underline; text-decoration-color: #a5c8e6; }
@@ -206,33 +204,58 @@ footer { margin-top: 54px; padding: 24px 0 34px; border-top: 1px solid var(--lin
 .credit { margin-top: 10px; font-size: 12.5px; }
 .credit a { color: inherit; text-decoration: underline; }
 
-@media (max-width: 800px) {
-  .profile { grid-template-columns: minmax(0, 1fr) 140px; column-gap: 24px; padding-block: 36px 30px; }
-  .contacts { gap: 7px; }
-  .contacts a { padding-inline: 8px; font-size: 12px; gap: 5px; }
-  .intro p { font-size: 16px; }
+@media (max-width: 900px) {
+  .profile-info { grid-template-columns: 132px 1fr auto; gap: 10px 20px; padding-left: 14px; }
+  .contacts { column-gap: 20px; }
 }
-@media (max-width: 700px) {
-  .profile { grid-template-columns: minmax(0, 1fr) clamp(78px, 24vw, 134px); column-gap: 14px; padding-block: 29px 23px; }
-  .portrait-frame { grid-row: 1; border-radius: 11px; }
-  .intro { align-self: center; }
-  .lab { font-size: 10px; margin-bottom: 12px; letter-spacing: .09em; }
+@media (max-width: 800px) {
+  .profile { padding-block: 20px; }
+  .campus { aspect-ratio: 3.7; }
+  .profile-info {
+    grid-template-columns: 124px minmax(0, 1fr);
+    grid-template-areas: "portrait intro" "portrait email" "portrait links";
+    padding: 19px 0 0 12px;
+    gap: 3px 20px;
+  }
+  .intro p { font-size: 16px; }
+  .email-row { margin-top: 0; }
+  .contacts { column-gap: 14px; }
+  .contacts a { font-size: 13px; gap: 5px; }
+}
+@media (max-width: 620px) {
+  .profile { padding-block: 16px 14px; }
+  .campus { aspect-ratio: 2.95; border-radius: 12px; object-position: 73% center; }
+  .profile-info {
+    grid-template-columns: clamp(78px, 25vw, 120px) minmax(0, 1fr);
+    grid-template-areas: "portrait intro" "portrait email" "links links";
+    padding: 18px 0 0;
+    gap: 2px 13px;
+  }
+  .portrait-frame { margin-top: -37px; margin-left: 4px; padding: 4px; border-radius: 16px; }
+  .portrait { border-radius: 12px; }
+  .profile h1 { font-size: clamp(29px, 8.7vw, 42px); margin-bottom: 4px; }
+  .intro p { font-size: 14px; line-height: 1.4; text-wrap: balance; }
+  .intro .lab { font-size: 13px; }
   .lab .long { display: none; }
   .lab .short { display: inline; }
-  .profile h1 { font-size: clamp(30px, 9.4vw, 48px); }
-  .intro p { font-size: 15px; line-height: 1.35; text-wrap: balance; }
   .email { font-size: 14px; }
-  .contacts { grid-column: 1 / -1; margin-top: 16px; }
-  .contacts a { min-height: 37px; font-size: 13px; }
+  .contacts { justify-content: space-between; gap: 4px 8px; margin-top: 9px; }
+  .contacts a { min-height: 39px; }
+  .contacts i { font-size: 16px; }
+  .contacts .ai-google-scholar { font-size: 19px; }
 }
-@media (max-width: 475px) {
-  .contacts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .contacts a { justify-content: center; gap: 7px; }
+@media (max-width: 415px) {
+  .contacts a { font-size: 12px; gap: 4px; }
 }
 @media (max-width: 375px) {
-  .contacts a { font-size: 12px; padding-inline: 4px; gap: 5px; }
   .email { font-size: 13px; }
   .copy { padding: 6px 4px; }
+  .contacts { display: grid; grid-template-columns: 1fr 1fr; }
+  .contacts a { font-size: 14px; }
+}
+@media print {
+  .campus { display: none; }
+  .portrait-frame { margin: 0; }
 }
 @media (max-width: 800px) {
   :root { --bar: 58px; }
