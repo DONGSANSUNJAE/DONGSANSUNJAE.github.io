@@ -42,3 +42,23 @@ if (targets.every(Boolean)) {
   window.addEventListener('scroll', updateSection, {passive: true});
   window.addEventListener('resize', updateSection);
 }
+
+const copyButton = document.querySelector('.copy');
+const copyResult = document.querySelector('.copy-result');
+if (navigator.clipboard?.writeText && copyButton) {
+  copyButton.hidden = false;
+  let timeout;
+  copyButton.addEventListener('click', async () => {
+    const email = document.querySelector('.email');
+    try {
+      await navigator.clipboard.writeText(email.textContent.trim());
+      copyResult.textContent = 'Copied';
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(email);
+      copyResult.textContent = 'Email selected';
+    }
+    clearTimeout(timeout);
+    timeout = setTimeout(() => { copyResult.textContent = ''; }, 1800);
+  });
+}
