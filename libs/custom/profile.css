@@ -50,8 +50,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #3b92df; outline-offs
 }
 .bar, nav, .contacts, .contacts a, .cv, .footer { display: flex; align-items: center; }
 .bar { min-height: var(--bar); gap: 32px; }
-.monogram { margin-right: auto; font: 580 30px/1 var(--serif); padding-top: 6px; color: var(--ink); letter-spacing: -2px; }
-.monogram span { color: #328add; }
+.wordmark { margin-right: auto; font: 580 28px/1 var(--serif); padding-top: 6px; color: var(--ink); letter-spacing: -.045em; }
 nav { gap: clamp(18px, 2.1vw, 30px); }
 nav a, .cv, .contacts a { font-size: 14px; font-weight: 500; }
 nav a { color: #435268; line-height: var(--bar); position: relative; }
