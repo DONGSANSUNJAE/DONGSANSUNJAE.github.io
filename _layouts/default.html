@@ -11,8 +11,8 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/hc.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/libs/external/font-awesome-4.7.0/css/font-awesome.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/libs/external/academicons-1.8.6/css/academicons.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/libs/custom/profile.css' | relative_url }}?v=5">
-  <script defer src="{{ '/libs/custom/profile.js' | relative_url }}?v=2"></script>
+  <link rel="stylesheet" href="{{ '/libs/custom/profile.css' | relative_url }}?v=6">
+  <script defer src="{{ '/libs/custom/profile.js' | relative_url }}?v=3"></script>
 </head>
 <body id="top">
   <a href="#main" class="skip">Skip to content</a>
@@ -35,44 +35,46 @@
   </header>
 
   <main id="main">
-    <div class="profile wrap" id="about">
-      <img class="campus" src="{{ '/assets/profile-pics/yonsei-summer.webp' | relative_url }}" width="2172" height="724" alt="" fetchpriority="high">
-      <div class="profile-info">
-        <div class="portrait-frame">
-          <img class="portrait" src="{{ profile.profile_pic | relative_url }}" width="312" height="312" alt="{{ profile.name }}">
+    <div class="profile" id="about">
+      <div class="profile-layout wrap">
+        <div class="profile-info">
+          <div class="portrait-frame">
+            <img class="portrait" src="{{ profile.profile_pic | relative_url }}" width="312" height="312" alt="{{ profile.name }}">
+          </div>
+          <div class="intro">
+            <h1>{{ profile.name | escape }}</h1>
+            <p>{{ profile.title | escape }}</p>
+            <p class="lab">Medical <span class="long">Artificial Intelligence</span><span class="short">AI</span> Laboratory</p>
+          </div>
+          <div class="email-row">
+            <a class="email" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+            <button class="copy" hidden type="button" aria-label="Copy email address" title="Copy email address">
+              <svg width="15" height="15" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true">
+                <rect x="7" y="7" width="10.5" height="10.5" rx="2"/>
+                <path d="M4.5 13h-.25a2 2 0 0 1-2-2V4.25a2 2 0 0 1 2-2H11a2 2 0 0 1 2 2v.25"/>
+              </svg>
+            </button>
+            <span class="copy-result" role="status"></span>
+          </div>
+          <div class="contacts">
+            {% if profile.google_scholar and profile.google_scholar != "" %}
+            <a href="{{ profile.google_scholar | escape }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+            {% endif %}
+            {% if profile.orcid and profile.orcid != "" %}
+            <a href="{{ profile.orcid }}" target="_blank" rel="me noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a>
+            {% endif %}
+            {% if profile.github and profile.github != "" %}
+            <a href="{{ profile.github }}" target="_blank" rel="me noopener"><i class="fa fa-github" aria-hidden="true"></i>GitHub</a>
+            {% endif %}
+            {% if profile.linkedin and profile.linkedin != "" %}
+            <a href="{{ profile.linkedin }}" target="_blank" rel="me noopener"><i class="fa fa-linkedin-square" aria-hidden="true"></i>LinkedIn</a>
+            {% endif %}
+            {% if profile.semantic_scholar and profile.semantic_scholar != "" %}
+            <a href="{{ profile.semantic_scholar }}" target="_blank" rel="noopener"><i class="ai ai-semantic-scholar" aria-hidden="true"></i>Semantic Scholar</a>
+            {% endif %}
+          </div>
         </div>
-        <div class="intro">
-          <h1>{{ profile.name | escape }}</h1>
-          <p>{{ profile.title | escape }}</p>
-          <p class="lab">Medical <span class="long">Artificial Intelligence</span><span class="short">AI</span> Laboratory</p>
-        </div>
-        <div class="email-row">
-          <a class="email" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
-          <button class="copy" hidden type="button" aria-label="Copy email address" title="Copy email address">
-            <svg width="15" height="15" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true">
-              <rect x="7" y="7" width="10.5" height="10.5" rx="2"/>
-              <path d="M4.5 13h-.25a2 2 0 0 1-2-2V4.25a2 2 0 0 1 2-2H11a2 2 0 0 1 2 2v.25"/>
-            </svg>
-          </button>
-          <span class="copy-result" role="status"></span>
-        </div>
-        <div class="contacts">
-          {% if profile.google_scholar and profile.google_scholar != "" %}
-          <a href="{{ profile.google_scholar | escape }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
-          {% endif %}
-          {% if profile.orcid and profile.orcid != "" %}
-          <a href="{{ profile.orcid }}" target="_blank" rel="me noopener"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a>
-          {% endif %}
-          {% if profile.github and profile.github != "" %}
-          <a href="{{ profile.github }}" target="_blank" rel="me noopener"><i class="fa fa-github" aria-hidden="true"></i>GitHub</a>
-          {% endif %}
-          {% if profile.linkedin and profile.linkedin != "" %}
-          <a href="{{ profile.linkedin }}" target="_blank" rel="me noopener"><i class="fa fa-linkedin-square" aria-hidden="true"></i>LinkedIn</a>
-          {% endif %}
-          {% if profile.semantic_scholar and profile.semantic_scholar != "" %}
-          <a href="{{ profile.semantic_scholar }}" target="_blank" rel="noopener"><i class="ai ai-semantic-scholar" aria-hidden="true"></i>Semantic Scholar</a>
-          {% endif %}
-        </div>
+        {% include vla.html %}
       </div>
     </div>
     <div class="wrap">

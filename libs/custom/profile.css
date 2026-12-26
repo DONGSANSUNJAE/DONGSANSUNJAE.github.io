@@ -66,46 +66,35 @@ nav a[aria-current]::after {
 
 /* Profile */
 .profile {
-  padding-block: 26px 25px;
-  border-bottom: 1px solid var(--line);
+  background: linear-gradient(108deg, #f6faff 0%, #f0f6ff 48%, #e8efff 100%);
+  border-bottom: 1px solid #dce6f5;
 }
-.campus {
-  width: 100%;
-  height: auto;
-  display: block;
-  aspect-ratio: 4.28;
-  object-fit: cover;
-  object-position: 66% 48%;
-  border-radius: 16px;
+.profile-layout {
+  display: grid;
+  grid-template-columns: 1fr 39%;
+  gap: 22px;
+  align-items: center;
+  padding-block: 30px 25px;
 }
 .profile-info {
   display: grid;
-  grid-template-columns: 150px 1fr auto;
-  grid-template-areas: "portrait intro email" "portrait links links";
-  align-items: start;
-  gap: 12px 26px;
-  padding: 24px 6px 0 22px;
+  grid-template-columns: 115px minmax(0, 1fr);
+  grid-template-areas: "portrait intro" "portrait email" "links links";
+  column-gap: 25px;
+  align-items: center;
 }
-.portrait-frame {
-  grid-area: portrait;
-  border-radius: 21px;
-  padding: 5px;
-  margin-top: -53px;
-  background: white;
-  position: relative;
-  box-shadow: 0 1px 4px #1339680c;
-}
-.portrait { display: block; width: 100%; height: auto; border-radius: 16px; }
+.portrait-frame { grid-area: portrait; }
+.portrait { display: block; width: 100%; height: auto; border-radius: 23%; }
 .intro { grid-area: intro; }
 .profile h1 {
-  font-size: clamp(42px, 4.7vw, 51px);
-  letter-spacing: -.042em;
-  font-weight: 490;
-  line-height: 1.07;
-  margin-bottom: 3px;
+  font: 620 clamp(42px, 5.45vw, 55px)/1.08 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif;
+  color: #111e38;
+  letter-spacing: -.032em;
+  word-spacing: .035em;
+  margin: 0 0 12px -2px;
 }
-.intro p { font-size: 17px; line-height: 1.45; letter-spacing: -.015em; color: var(--ink); }
-.intro .lab { margin-top: 2px; font-size: 15px; color: var(--light); }
+.intro p { font-size: 17px; line-height: 1.44; letter-spacing: -.015em; color: var(--ink); }
+.intro .lab { margin-top: 2px; font-size: 15px; color: #4b5e7c; }
 .lab .short { display: none; }
 .email-row {
   grid-area: email;
@@ -113,12 +102,12 @@ nav a[aria-current]::after {
   align-items: center;
   position: relative;
   width: fit-content;
-  margin-top: 10px;
+  margin-top: 7px;
 }
-.email { font-size: 15px; color: #1266b2; }
+.email { font-size: 15px; color: #1f56c5; font-weight: 500; }
 .copy {
   cursor: pointer; background: transparent; border: 0;
-  color: #57738f; padding: 7px; margin-left: 2px; line-height: 0;
+  color: #4e6c9b; padding: 7px; margin-left: 2px; line-height: 0;
 }
 .copy:hover { color: var(--ink); }
 .copy-result:not(:empty) {
@@ -128,20 +117,43 @@ nav a[aria-current]::after {
 .contacts {
   grid-area: links;
   flex-wrap: wrap;
-  gap: 6px 24px;
+  gap: 6px 25px;
+  margin-top: 22px;
 }
-.contacts a {
-  gap: 6px;
-  min-height: 34px;
-  font-size: 14px;
-  color: var(--ink);
-}
-.contacts i { font-size: 18px; }
-.contacts .ai-google-scholar { font-size: 22px; color: #2878d4; }
-.contacts .ai-orcid { color: #77a51e; }
-.contacts .fa-github { color: #182334; }
-.contacts .fa-linkedin-square { color: #086ab9; }
+.contacts a { gap: 6px; min-height: 34px; color: var(--ink); }
+.contacts i { font-size: 18px; color: #255dd1; }
+.contacts .ai-google-scholar { font-size: 22px; }
 .contacts a:hover, .contacts a:focus-visible { color: var(--link); }
+
+.vla { display: grid; justify-items: center; }
+.vla-scene { width: 100%; display: block; pointer-events: none; }
+.vla-command {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 38px;
+  padding: 0 15px;
+  background: rgb(255 255 255 / .78);
+  border: 1px solid #cddbf5;
+  border-radius: 22px;
+  color: #263c63;
+  font: 500 13px/1.4 "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  letter-spacing: -.035em;
+}
+.vla-object { color: #b84405; }
+.pick-ball .vla-object { color: #255dd1; }
+.vla-scene [role="button"] { pointer-events: all; cursor: pointer; outline: none; }
+.vla-scene [role="button"]:focus-visible .tracker { opacity: 1; }
+@media (hover: hover) {
+  .vla-scene [role="button"]:hover .tracker { opacity: 1; }
+}
+.vla-command svg { color: #255dd1; }
+.vla-command:enabled { cursor: pointer; }
+.vla-command:enabled:hover { background: white; border-color: #739fee; }
+.vla-command:disabled { opacity: 1; }
+.vla-command:disabled svg { display: none; }
+
 .bio { padding-top: 34px; line-height: 1.76; font-size: 16.5px; text-wrap: pretty; }
 .bio p+p { margin-top: 13px; }
 .bio a, .news-item a { text-decoration: underline; text-decoration-color: #a5c8e6; }
@@ -203,45 +215,44 @@ footer { margin-top: 54px; padding: 24px 0 34px; border-top: 1px solid var(--lin
 .credit { margin-top: 10px; font-size: 12.5px; }
 .credit a { color: inherit; text-decoration: underline; }
 
-@media (max-width: 900px) {
-  .profile-info { grid-template-columns: 132px 1fr auto; gap: 10px 20px; padding-left: 14px; }
-  .contacts { column-gap: 20px; }
-}
-@media (max-width: 800px) {
-  .profile { padding-block: 20px; }
-  .campus { aspect-ratio: 3.7; }
-  .profile-info {
-    grid-template-columns: 124px minmax(0, 1fr);
-    grid-template-areas: "portrait intro" "portrait email" "portrait links";
-    padding: 19px 0 0 12px;
-    gap: 3px 20px;
-  }
+@media (max-width: 940px) {
+  .profile-info { grid-template-columns: 96px minmax(0, 1fr); column-gap: 18px; }
   .intro p { font-size: 16px; }
-  .email-row { margin-top: 0; }
-  .contacts { column-gap: 14px; }
+  .intro .lab { font-size: 14px; }
+  .contacts { column-gap: 15px; margin-top: 13px; }
   .contacts a { font-size: 13px; gap: 5px; }
 }
-@media (max-width: 620px) {
-  .profile { padding-block: 16px 14px; }
-  .campus { aspect-ratio: 2.95; border-radius: 12px; object-position: 73% center; }
+@media (max-width: 800px) {
+  .profile-layout { column-gap: 12px; grid-template-columns: 1fr 38%; }
+  .profile-info { grid-template-columns: 80px minmax(0, 1fr); column-gap: 15px; }
+  .profile h1 { font-size: 40px; margin-bottom: 8px; }
+  .intro p { font-size: 15px; }
+  .contacts { column-gap: 11px; }
+  .vla-command { font-size: 12px; padding-inline: 11px; gap: 6px; }
+}
+@media (max-width: 735px) {
+  .profile-layout { grid-template-columns: 1fr; gap: 8px; padding-block: 28px 20px; }
   .profile-info {
-    grid-template-columns: clamp(78px, 25vw, 120px) minmax(0, 1fr);
-    grid-template-areas: "portrait intro" "portrait email" "links links";
-    padding: 18px 0 0;
-    gap: 2px 13px;
+    width: min(100%, 450px);
+    justify-self: center;
+    grid-template-columns: clamp(74px, 22vw, 112px) minmax(0, 1fr);
+    column-gap: clamp(14px, 4vw, 23px);
   }
-  .portrait-frame { margin-top: -37px; margin-left: 4px; padding: 4px; border-radius: 16px; }
-  .portrait { border-radius: 12px; }
-  .profile h1 { font-size: clamp(29px, 8.7vw, 42px); margin-bottom: 4px; }
-  .intro p { font-size: 14px; line-height: 1.4; text-wrap: balance; }
-  .intro .lab { font-size: 13px; }
-  .lab .long { display: none; }
-  .lab .short { display: inline; }
+  .profile h1 { font-size: clamp(28px, 8.5vw, 46px); margin-left: -1px; }
+  .intro p { font-size: clamp(14px, 3.7vw, 16px); line-height: 1.4; text-wrap: balance; }
+  .intro .lab { font-size: clamp(13px, 3.45vw, 15px); }
+  .email-row { margin-top: 3px; }
   .email { font-size: 14px; }
-  .contacts { justify-content: space-between; gap: 4px 8px; margin-top: 9px; }
-  .contacts a { min-height: 39px; }
+  .contacts { justify-content: space-between; gap: 4px 8px; margin-top: 11px; }
+  .contacts a { min-height: 38px; }
   .contacts i { font-size: 16px; }
   .contacts .ai-google-scholar { font-size: 19px; }
+  .vla { width: min(73vw, 285px); justify-self: center; }
+  .vla-command { min-height: 36px; }
+}
+@media (max-width: 470px) {
+  .lab .long { display: none; }
+  .lab .short { display: inline; }
 }
 @media (max-width: 415px) {
   .contacts a { font-size: 12px; gap: 4px; }
@@ -249,12 +260,11 @@ footer { margin-top: 54px; padding: 24px 0 34px; border-top: 1px solid var(--lin
 @media (max-width: 375px) {
   .email { font-size: 13px; }
   .copy { padding: 6px 4px; }
-  .contacts { display: grid; grid-template-columns: 1fr 1fr; }
-  .contacts a { font-size: 14px; }
+  .contacts i { display: none; }
 }
 @media print {
-  .campus { display: none; }
-  .portrait-frame { margin: 0; }
+  .profile-layout { display: block; }
+  .vla { display: none; }
 }
 @media (max-width: 800px) {
   :root { --bar: 58px; }
